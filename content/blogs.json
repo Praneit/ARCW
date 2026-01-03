@@ -1,0 +1,33 @@
+[
+  {
+    "id": "blog-001",
+    "title": "US Election 2025: Portfolio Balancing for Policy Shifts",
+    "slug": "us-election-2025-portfolio-balancing",
+    "excerpt": "Analyzing potential market impacts of the 2025 US Presidential election and restructuring portfolios for policy changes.",
+    "content": "Full blog content in markdown format...",
+    "image": "https://images.unsplash.com/photo-1551135049-8a33b2fb2f5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "date": "2025-01-15",
+    "topics": ["US Elections", "Portfolio Strategy"],
+    "readTime": 8,
+    "status": "published",
+    "author": "Arcjet Research Team",
+    "createdAt": "2025-01-10T10:30:00Z",
+    "updatedAt": "2025-01-10T10:30:00Z"
+  },
+  {
+    "id": "blog-002",
+    "title": "Geopolitical Flashpoints 2025: Defensive Portfolio Construction",
+    "slug": "geopolitical-flashpoints-2025-defensive-portfolio",
+    "excerpt": "Strategic allocation to defensive assets as hedges against escalating geopolitical tensions.",
+    "content": "Full blog content in markdown format...",
+    "image": "https://images.unsplash.com/photo-1589652717521-10c0d092dea9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "date": "2025-02-03",
+    "topics": ["Geopolitical Risk", "Defensive Assets"],
+    "readTime": 10,
+    "status": "published",
+    "author": "Arcjet Research Team",
+    "createdAt": "2025-01-25T14:20:00Z",
+    "updatedAt": "2025-01-25T14:20:00Z"
+  }
+  // Add more blogs here...
+]

@@ -1,0 +1,104 @@
+{
+  "blogs": [
+    {
+      "id": "blog-001",
+      "title": "US Election 2025: Portfolio Balancing for Policy Shifts",
+      "slug": "us-election-2025-portfolio-balancing",
+      "excerpt": "Analyzing potential market impacts of the 2025 US Presidential election and restructuring portfolios for tax policy changes, infrastructure spending, and regulatory shifts across sectors.",
+      "image": "https://images.unsplash.com/photo-1551135049-8a33b2fb2f5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "date": "2025-01-15",
+      "topics": ["US Elections", "Portfolio Strategy"],
+      "readTime": 8,
+      "status": "published",
+      "author": "Arcjet Research Team",
+      "contentFile": "blog-001.json"
+    },
+    {
+      "id": "blog-002",
+      "title": "Geopolitical Flashpoints 2025: Defensive Portfolio Construction",
+      "slug": "geopolitical-flashpoints-2025-defensive-portfolio",
+      "excerpt": "Strategic allocation to gold, Swiss francs, and select commodities as hedges against escalating Middle East tensions and Asia-Pacific territorial disputes affecting global supply chains.",
+      "image": "https://images.unsplash.com/photo-1589652717521-10c0d092dea9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "date": "2025-02-03",
+      "topics": ["Geopolitical Risk", "Defensive Assets"],
+      "readTime": 10,
+      "status": "published",
+      "author": "Arcjet Research Team",
+      "contentFile": "blog-002.json"
+    },
+    {
+      "id": "blog-003",
+      "title": "Post-Budget 2025: Indian Market Sector Rotation Strategy",
+      "slug": "post-budget-2025-indian-market-sector-rotation",
+      "excerpt": "Capitalizing on infrastructure, renewable energy, and manufacturing incentives announced in India's 2025 budget while reducing exposure to potentially taxed sectors.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "date": "2025-01-28",
+      "topics": ["India Budget", "Sector Rotation"],
+      "readTime": 7,
+      "status": "published",
+      "author": "Arcjet Research Team",
+      "contentFile": "blog-003.json"
+    },
+    {
+      "id": "blog-004",
+      "title": "Q2 2025 Recession Watch: Quality & Duration Balancing",
+      "slug": "q2-2025-recession-watch-quality-duration-balancing",
+      "excerpt": "As leading indicators signal economic slowing, we're increasing allocation to high-grade corporate bonds, shortening duration, and identifying defensive equity sectors with pricing power.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "date": "2025-03-12",
+      "topics": ["Recession Risk", "Fixed Income"],
+      "readTime": 9,
+      "status": "published",
+      "author": "Arcjet Research Team",
+      "contentFile": "blog-004.json"
+    },
+    {
+      "id": "blog-005",
+      "title": "Global AI Regulation 2025: Tech Portfolio Rebalancing",
+      "slug": "global-ai-regulation-2025-tech-portfolio-rebalancing",
+      "excerpt": "Navigating impending EU and US AI regulations by overweighting compliant infrastructure plays while underweighting pure-play AI applications facing regulatory headwinds.",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "date": "2025-04-05",
+      "topics": ["AI Regulation", "Tech Allocation"],
+      "readTime": 8,
+      "status": "published",
+      "author": "Arcjet Research Team",
+      "contentFile": "blog-005.json"
+    },
+    {
+      "id": "blog-006",
+      "title": "COP30 Preview: Positioning for Green Policy Acceleration",
+      "slug": "cop30-preview-positioning-green-policy-acceleration",
+      "excerpt": "Anticipating global climate policy announcements and building positions in renewable energy, carbon capture, and sustainable agriculture ahead of regulatory tailwinds.",
+      "image": "https://images.unsplash.com/photo-1589652717521-10c0d092dea9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "date": "2025-02-18",
+      "topics": ["Climate Policy", "Green Investments"],
+      "readTime": 7,
+      "status": "published",
+      "author": "Arcjet Research Team",
+      "contentFile": "blog-006.json"
+    }
+  ],
+  "categories": [
+    "US Elections",
+    "Portfolio Strategy",
+    "Geopolitical Risk",
+    "Defensive Assets",
+    "India Budget",
+    "Sector Rotation",
+    "Recession Risk",
+    "Fixed Income",
+    "AI Regulation",
+    "Tech Allocation",
+    "Climate Policy",
+    "Green Investments"
+  ],
+  "stats": {
+    "totalBlogs": 6,
+    "publishedBlogs": 6,
+    "draftBlogs": 0,
+    "totalViews": 1250,
+    "averageReadTime": 8.2
+  },
+  "lastUpdated": "2024-12-15T10:30:00Z"
+}
